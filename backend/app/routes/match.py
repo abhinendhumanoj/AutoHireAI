@@ -1,5 +1,5 @@
 from fastapi import APIRouter
-from app.services.matcher import match_resume
+from app.services.resume_matcher import match_resume
 
 router = APIRouter()
 
@@ -13,6 +13,12 @@ def match_resume_route():
 
     pdf_path = "resumes/python/ABHINENDHU_MANOJ_RESUME_PYTHON.pdf"
 
-    result = match_resume(job_description, pdf_path)
+    role = "python"
+
+    result = match_resume(
+        job_description,
+        pdf_path,
+        role
+    )
 
     return result

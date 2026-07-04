@@ -1,8 +1,12 @@
 import os
 
-from app.services.matcher import match_resume
+from app.services.resume_matcher import match_resume
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
+BASE_DIR = os.path.dirname(
+    os.path.dirname(
+        os.path.dirname(__file__)
+    )
+)
 
 RESUME_PATHS = {
     "ai_ml": os.path.join(
@@ -41,6 +45,7 @@ RESUME_PATHS = {
     )
 }
 
+
 def select_best_resume(job_description):
 
     best_resume = None
@@ -51,7 +56,11 @@ def select_best_resume(job_description):
 
         if os.path.exists(path):
 
-            result = match_resume(job_description, path, role)
+            result = match_resume(
+                job_description,
+                path,
+                role
+            )
 
             score = result["match_score"]
 
@@ -63,6 +72,6 @@ def select_best_resume(job_description):
 
     return {
         "best_resume": best_resume,
-        "best_score": best_score,   
+        "best_score": best_score,
         "details": best_result
     }
