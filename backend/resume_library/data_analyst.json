@@ -43,7 +43,6 @@
                 "Generated predictive insights for electricity cost estimation and optimization."
             ],
             "skills_used": [
-                "C",
                 "Power BI"
             ]
         },
@@ -55,7 +54,6 @@
                 "Applied analytical and machine learning techniques to improve learning outcomes."
             ],
             "skills_used": [
-                "C",
                 "Python"
             ]
         },
@@ -67,10 +65,8 @@
                 "Enabled real-time vote tracking and result management."
             ],
             "skills_used": [
-                "C",
                 "MySQL",
-                "Python",
-                "SQL"
+                "Python"
             ]
         }
     ],
@@ -99,7 +95,7 @@
     ],
     "metadata": {
         "parser_version": "4.0",
-        "parsed_at": "2026-07-04T19:30:18.346681",
+        "parsed_at": "2026-07-06T11:50:24.468940",
         "source_file": "ABHINENDHU_MANOJ_DA_RESUME.pdf"
     }
 }
