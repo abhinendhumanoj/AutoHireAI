@@ -1,0 +1,71 @@
+{
+    "name": "Abhinendhu Manoj",
+    "email": "abhinendhumanoj@gmail.com",
+    "phone": "+91-8464958091",
+    "github": null,
+    "linkedin": null,
+    "portfolio": null,
+    "resume_role": "data_analyst",
+    "skills": [
+        "C",
+        "Excel",
+        "Git",
+        "GitHub",
+        "Machine Learning",
+        "MySQL",
+        "Power BI",
+        "Python",
+        "SQL"
+    ],
+    "technologies": [
+        "C",
+        "Excel",
+        "Git",
+        "GitHub",
+        "MySQL",
+        "Power BI",
+        "Python",
+        "SQL"
+    ],
+    "projects": [
+        "Personalized Learning System",
+        "\u2022 Developed an AI-powered recommendation system using Python.",
+        "\u2022 Generated personalized learning recommendations based on learner performance data.",
+        "\u2022 Applied machine learning techniques to improve learning outcomes and engagement.",
+        "AI-Driven Energy Intelligence for Educational Institutions",
+        "\u2022 Analyzed electricity consumption data using AI-driven analytical techniques.",
+        "\u2022 Developed predictive models for energy usage and cost estimation.",
+        "\u2022 Created dashboards to support intelligent monitoring and optimization.",
+        "Online Voting Machine",
+        "\u2022 Developed a secure voting application using Python and MySQL.",
+        "\u2022 Implemented authentication and one-vote validation.",
+        "\u2022 Enabled real-time vote tracking and result management.",
+        "Publications",
+        "AI-Driven Energy Intelligence for Educational Institutions",
+        "Mar 2026",
+        "IEEE GSEACT 2026"
+    ],
+    "education": [
+        "B.Tech (CSE), Hyderabad Institute of Technology and Management | CGPA: 7.56/10",
+        "2022 \u2013 2026"
+    ],
+    "experience": [
+        "AI & Cloud Intern, Edunet Foundation (AICTE - IBM SkillsBuild)",
+        "Jul 2025 \u2013 Aug 2025",
+        "\u2022 Completed AI and Cloud Computing training through IBM SkillsBuild.",
+        "\u2022 Applied Python and analytical techniques in AI-focused projects.",
+        "\u2022 Explored machine learning concepts and intelligent application development.",
+        "Data Analytics Intern, Galactix Solutions Pvt. Ltd.",
+        "May 2026 \u2013 Jun 2026",
+        "\u2022 Analyzed business and financial datasets using Excel, SQL, and Power BI.",
+        "\u2022 Developed KPI dashboards and visualization reports for data-driven decision making.",
+        "\u2022 Performed data cleaning, transformation, and reporting to generate actionable insights."
+    ],
+    "certifications": [
+        "Oracle OCI AI Foundations Associate | AI & Cloud Internship | Tata GenAI Data Analytics Simulation | Deloitte Data",
+        "Analytics Simulation | Cryptography I",
+        "AI & Cloud Intern, Edunet Foundation (AICTE - IBM SkillsBuild)",
+        "\u2022 Completed AI and Cloud Computing training through IBM SkillsBuild.",
+        "Tools: GitHub, VS Code, IBM Cloud"
+    ]
+}

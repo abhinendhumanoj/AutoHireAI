@@ -1,0 +1,105 @@
+{
+    "name": "Abhinendhu Manoj",
+    "email": "abhinendhumanoj@gmail.com",
+    "phone": "+91-8464958091",
+    "github": null,
+    "linkedin": null,
+    "portfolio": null,
+    "resume_role": "data_analyst",
+    "role_scores": {
+        "ai_ml": 5,
+        "data_analyst": 25,
+        "python": 5,
+        "software_engineer": 7,
+        "general": 0
+    },
+    "skills": [
+        "C",
+        "Excel",
+        "Git",
+        "GitHub",
+        "Machine Learning",
+        "MySQL",
+        "Power BI",
+        "Python",
+        "SQL"
+    ],
+    "technologies": [
+        "C",
+        "Excel",
+        "Git",
+        "GitHub",
+        "MySQL",
+        "Power BI",
+        "Python",
+        "SQL"
+    ],
+    "projects": [
+        {
+            "title": "AI-Driven Energy Intelligence for Educational Institutions",
+            "description": [
+                "Analyzed 12+ months of electricity consumption data to identify usage patterns.",
+                "Developed Power BI dashboards and reports for monitoring energy performance.",
+                "Generated predictive insights for electricity cost estimation and optimization."
+            ],
+            "skills_used": [
+                "C",
+                "Power BI"
+            ]
+        },
+        {
+            "title": "Personalized Learning System",
+            "description": [
+                "Analyzed learner performance data using Python.",
+                "Generated personalized learning recommendations based on performance metrics.",
+                "Applied analytical and machine learning techniques to improve learning outcomes."
+            ],
+            "skills_used": [
+                "C",
+                "Python"
+            ]
+        },
+        {
+            "title": "Online Voting Machine",
+            "description": [
+                "Developed a secure voting application using Python and MySQL.",
+                "Implemented authentication and one-vote validation.",
+                "Enabled real-time vote tracking and result management."
+            ],
+            "skills_used": [
+                "C",
+                "MySQL",
+                "Python",
+                "SQL"
+            ]
+        }
+    ],
+    "education": [
+        "B.Tech (CSE), Hyderabad Institute of Technology and Management | CGPA: 7.56/10",
+        "2022 \u2013 2026"
+    ],
+    "experience": [
+        "Data Analytics Intern, Galactix Solutions Pvt. Ltd.",
+        "May 2026 \u2013 Jun 2026",
+        "\u2022 Analyzed business and financial datasets using Excel, SQL, and Power BI.",
+        "\u2022 Developed KPI dashboards and reports to support data-driven decision making.",
+        "\u2022 Generated actionable insights through data cleaning, transformation, and analysis.",
+        "AI & Cloud Intern, Edunet Foundation (AICTE - IBM SkillsBuild)",
+        "Jul 2025 \u2013 Aug 2025",
+        "\u2022 Completed AI and Cloud Computing training through IBM SkillsBuild.",
+        "\u2022 Developed practical applications using Python and cloud technologies.",
+        "\u2022 Strengthened software development and technical problem-solving skills."
+    ],
+    "certifications": [
+        "AI & Cloud Intern, Edunet Foundation (AICTE - IBM SkillsBuild)",
+        "Cloud Internship | Cryptography I",
+        "Deloitte Data Analytics Simulation | Tata GenAI Data Analytics Simulation | Oracle OCI AI Foundations Associate | AI &",
+        "Tools: GitHub, VS Code, IBM Cloud",
+        "\u2022 Completed AI and Cloud Computing training through IBM SkillsBuild."
+    ],
+    "metadata": {
+        "parser_version": "4.0",
+        "parsed_at": "2026-07-04T19:30:18.346681",
+        "source_file": "ABHINENDHU_MANOJ_DA_RESUME.pdf"
+    }
+}
