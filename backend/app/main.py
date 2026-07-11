@@ -9,9 +9,11 @@ from app.routes.jobs import router as jobs_router
 from app.routes.filter_jobs import router as filter_router
 from app.routes.apply import router as apply_router
 from app.routes.resumes import router as resumes_crud_router
+from app.routes.job_management import router as job_management_router
 
 app = FastAPI()
 
+app.include_router(job_management_router)
 app.include_router(upload_router)
 app.include_router(parser_router)
 app.include_router(matcher_router)
